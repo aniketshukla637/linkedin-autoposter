@@ -3,15 +3,13 @@ import os
 import requests
 
 # These come from your GitHub Secrets (the locker)
-GH_PAT = os.environ["GH_PAT"]
-GROQ_API_KEY = os.environ["GROQ_API_KEY"]
-GH_PAT		
-GROQ_API_KEY		
-TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
-TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+GH_TOKEN = os.environ["GH_PAT"]
+GROQ_KEY = os.environ["GROQ_API_KEY"]
+TG_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
+TG_CHAT = os.environ["TELEGRAM_CHAT_ID"]
 THIS_REPO = os.environ.get("GITHUB_REPOSITORY", "")
 
-# The AI model name. If you get an error about the model, see the note below.
+# The AI model name. If you get a 404 error, check console.groq.com/docs/models
 MODEL = "openai/gpt-oss-120b"
 
 GH_HEADERS = {
