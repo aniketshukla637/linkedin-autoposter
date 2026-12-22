@@ -5,8 +5,8 @@ import requests
 # These come from your GitHub Secrets (the locker)
 GH_TOKEN = os.environ["GH_PAT"]
 GROQ_KEY = os.environ["GROQ_API_KEY"]
-TG_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
-TG_CHAT = os.environ["TELEGRAM_CHAT_ID"]
+TG_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"].split()[0]
+TG_CHAT = os.environ["TELEGRAM_CHAT_ID"].split()[0]
 THIS_REPO = os.environ.get("GITHUB_REPOSITORY", "")
 
 # The AI model name. If you get a 404 error, check console.groq.com/docs/models
